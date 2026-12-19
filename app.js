@@ -5,7 +5,7 @@ const PROJECTS = [
     category: 'ai',
     categoryLabel: 'GrokBot & AI',
     status: 'Production · 83 Tests Passing',
-    featured: true,
+    featured: false,
     impact: 'Scans eBay messages every 5 min with policy-guarded AI replies',
     summary: 'Serverless human-in-the-loop AI customer-service platform on Netlify and encrypted PostgreSQL.',
     details: [
@@ -133,19 +133,24 @@ const PROJECTS = [
   },
   {
     id: 'walmart-map',
-    title: 'Walmart Incentive MAP Removal Bot',
+    title: 'Walmart MAP Compliance Suite',
     category: 'marketplace',
     categoryLabel: 'Marketplace Bots',
-    status: 'Live & Connected',
-    featured: false,
-    impact: 'Saves 30 min daily & prevents MAP violations',
-    summary: 'Daily automated checks that flag and unenroll MAP-restricted SKUs from Walmart Incentive Program.',
+    status: 'Live Production · 4 Iterations',
+    featured: true,
+    impact: '2 hrs manual → ~5 min operator time · 100% MAP coverage (248-item run)',
+    summary: 'Two-tool pipeline: Flask MAP Auditor + Chrome MV3 bulk unenroller for Walmart-funded incentives.',
     details: [
-      'Continuously matches enrolled Walmart Incentive SKUs against brand MAP restriction lists.',
-      'Automatically unenrolls violating SKUs daily to protect brand relationships and seller compliance.'
+      'Problem: Walmart-funded incentive discounts pushed SKUs below MAP, breaching brand agreements. Reconciling Metabase vs. Seller Center manually took ~1 full day, only sampled SKUs, and required an 8-click sequence per item with no bulk action.',
+      'MAP Auditor (Python/Flask): Reads Walmart incentive reports, queries Metabase per SKU, and exports a colour-coded Excel workbook sorted by shortfall ($ and %), classifying every SKU into Below MAP, MAP Blank, Compliant, or Absent from Metabase — never counting blank MAP as a pass.',
+      'Incentive Unenroller (Chrome Extension, MV3): Consumes the Auditor output directly with zero re-keying, verifies each row matches the searched Item ID, unenrolls unattended across 4 production-hardened iterations, and generates timestamped Success / Already Unenrolled / Not Found / Failed reports.',
+      'Impact: 250-item batch completes in 25–30 min unattended (~5 min operator involvement) vs. ~2 hrs manual (~9 hrs/month saved at 1 batch/week), moving compliance from partial sampling to 100% and eliminating Metabase query truncation & mis-click failures.'
     ],
-    stack: ['Python', 'Walmart Marketplace', 'MAP Compliance'],
-    links: [{ label: 'View Repo ↗', url: 'https://github.com/ana-2511/Walmart-Incentive-Unenroller' }]
+    stack: ['Python / Flask', 'Chrome MV3', 'JavaScript', 'Metabase', 'Excel', 'Claude AI'],
+    links: [
+      { label: 'Bulk Unenroller ↗', url: 'https://github.com/ana-2511/Walmart-Incentive-Unenroller' },
+      { label: 'MAP Auditor ↗', url: 'https://github.com/ana-2511/Walmart-Incentive-vs-MAP-checker' }
+    ]
   },
   {
     id: 'map-monitor',
