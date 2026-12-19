@@ -22,15 +22,18 @@ const PROJECTS = [
     category: 'extensions',
     categoryLabel: 'Chrome & Web Apps',
     status: 'Live Production',
-    featured: false,
+    featured: true,
     impact: 'Instant TBP, break-even & Buy Box check for any Amazon marketplace',
-    summary: 'Company-wide web app with admin panel turning vendor promotion sheets into pricing decisions.',
+    summary: 'Netlify web app linking Metabase, Synccentric & Amazon SP-API with custom Excel/CSV export.',
     details: [
-      'Converts raw vendor promotion sheets into updated TBP, break-even price, and recommended selling price.',
-      'Runs live Buy Box checks across international Amazon marketplaces to accelerate vendor promo approval decisions.'
+      'Users upload vendor promo sheets to compute new TBP, break-even price, selling price, and Buy Box win/discount checks for any Amazon marketplace.',
+      'Password-protected Admin panel securely connects Metabase, Synccentric, and Amazon SP-API (backup Buy Box source) via Netlify env vars.'
     ],
-    stack: ['Web App', 'Pricing Automation', 'Amazon APIs', 'Admin Panel'],
-    links: [{ label: 'Live Tool ↗', url: 'https://promotion.ergode.com' }]
+    stack: ['JavaScript', 'Netlify Serverless', 'Metabase', 'Amazon SP-API', 'Synccentric'],
+    links: [
+      { label: 'Live Tool ↗', url: 'https://promotion.ergode.com' },
+      { label: 'GitHub Repo ↗', url: 'https://github.com/ana-2511/Promotion-analysis-tool' }
+    ]
   },
   {
     id: 'mcp-listing',
@@ -196,20 +199,39 @@ const PROJECTS = [
     links: [{ label: 'Wintron Scraper ↗', url: 'https://github.com/ana-2511/wintron-scraper' }]
   },
   {
+    id: 'warehouse-scheduled',
+    title: 'Scheduled Warehouse Dashboard & Emailer',
+    category: 'marketplace',
+    categoryLabel: 'Marketplace Bots',
+    status: 'Scheduled Production',
+    featured: false,
+    impact: 'Automated daily 9 AM & Monday 11 AM IST ops digests',
+    summary: 'GitHub Actions + Playwright capture live Metabase, Zoho WMS & Sheets dashboards and email reports.',
+    details: [
+      'Live Netlify warehouse dashboard pulls real-time data from Metabase, Zoho WMS, and Google Sheets.',
+      'Scheduled GitHub Actions jobs run daily at 9:00 AM IST and Mondays at 11:00 AM IST: wait for widgets to render, take sharp uncropped screenshots, and email stakeholders with Excel/CSV attachments via SMTP.'
+    ],
+    stack: ['Python', 'Playwright', 'GitHub Actions', 'Zoho WMS', 'Metabase', 'Netlify'],
+    links: [
+      { label: 'Emailer Repo ↗', url: 'https://github.com/ana-2511/warehouse-dashboard-email' },
+      { label: 'Dashboard Repo ↗', url: 'https://github.com/ana-2511/warehouse_dashboard' }
+    ]
+  },
+  {
     id: 'warehouse-reporting',
-    title: 'Warehouse Reporting & Invoice Auditor',
+    title: 'Invoice Auditor & Vendor Email Router',
     category: 'extensions',
     categoryLabel: 'Chrome & Web Apps',
     status: 'Production',
     featured: false,
-    impact: 'Automated daily/weekly ops emails + overpayment detection',
-    summary: 'Scheduled GitHub Actions reporting, 24/7 vendor email router, and live vendor invoice dashboard.',
+    impact: 'Flags vendor overpayments + 24/7 automated email routing',
+    summary: 'Live discrepancy dashboard across thousands of transactions plus Apps Script email routing.',
     details: [
-      'GitHub Actions jobs email live Metabase, Zoho WMS, and Google Sheets reports automatically.',
-      'Google Apps Script routes incoming vendor emails 24/7 to the owning vendor manager; dashboard flags invoice overpayments across thousands of transactions.'
+      'Live invoice dashboard detects vendor overpayment discrepancies across thousands of transactions.',
+      'Google Apps Script routes incoming vendor emails 24/7 to the owning vendor manager automatically.'
     ],
-    stack: ['GitHub Actions', 'Apps Script', 'Zoho WMS', 'Metabase', 'SQL'],
-    links: [{ label: 'Warehouse Dashboard ↗', url: 'https://github.com/ana-2511/warehouse_dashboard' }]
+    stack: ['Google Apps Script', 'SQL', 'Metabase', 'Dashboards'],
+    links: [{ label: 'Email Router Repo ↗', url: 'https://github.com/ana-2511/VRM-Email-Automation-Script' }]
   },
   {
     id: 'isi-glacial',
