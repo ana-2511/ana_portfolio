@@ -1,880 +1,457 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Anangsha Halder — AI & Automation Engineer. Building production agentic pipelines, ML research at ISI Kolkata, Springer-published author." />
-<meta property="og:title" content="Anangsha Halder · AI & Automation Engineer" />
-<meta property="og:description" content="I build the AI that automates the work — and the ML that informs it." />
-<meta property="og:type" content="website" />
-<title>Anangsha Halder · AI & Automation Engineer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anangsha Halder — Marketplace Automation, GrokBot &amp; AI Engineer</title>
+  <meta name="description" content="Freelance E-commerce Marketplace Operations, GrokBot &amp; AI Automation Specialist. Built scrapers for 17,000+ SKUs, MCP listing tools, Chrome extensions, and grew Amazon UAE from $0 to $18K in 2 months." />
+  <meta property="og:title" content="Anangsha Halder — Marketplace Automation, GrokBot &amp; AI Engineer" />
+  <meta property="og:description" content="Ship production automation fast: web scrapers, GrokBot &amp; MCP workflows, Chrome extensions, and Amazon/eBay/Etsy/Walmart ops bots." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0d10" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
-
-<!-- Modular Global Stylesheet -->
-<link rel="stylesheet" href="css/portfolio.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
 
-<!-- Atmosphere Elements -->
-<div class="grain"></div>
-<div class="scroll-progress" id="scrollProgress"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-<div class="cursor-dot" id="cursorDot"></div>
-<div class="orb o1" aria-hidden="true"></div>
-<div class="orb o2" aria-hidden="true"></div>
-<div class="orb o3" aria-hidden="true"></div>
-<div class="topo">
-  <svg viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-    <g stroke="rgba(244,233,216,0.07)" stroke-width="1" fill="none">
-      <path d="M0,200 Q300,180 600,220 T1200,200"/>
-      <path d="M0,240 Q300,225 600,260 T1200,245"/>
-      <path d="M0,290 Q300,275 600,300 T1200,290"/>
-      <path d="M0,350 Q300,330 600,360 T1200,345"/>
-      <path d="M0,420 Q300,395 600,425 T1200,415"/>
-      <path d="M0,500 Q300,470 600,500 T1200,490"/>
-      <path d="M0,580 Q300,550 600,585 T1200,575"/>
-      <path d="M0,670 Q300,640 600,675 T1200,665"/>
-      <path d="M0,770 Q300,740 600,775 T1200,765"/>
-      <path d="M0,880 Q300,855 600,890 T1200,880"/>
-      <path d="M0,1000 Q300,975 600,1010 T1200,1000"/>
-      <path d="M0,1130 Q300,1105 600,1140 T1200,1130"/>
-      <path d="M0,1270 Q300,1245 600,1280 T1200,1270"/>
-      <path d="M0,1420 Q300,1395 600,1430 T1200,1420"/>
-      <path d="M0,1580 Q300,1555 600,1590 T1200,1580"/>
-    </g>
-  </svg>
-</div>
-
-<!-- Navigation -->
-<nav>
-  <div class="inner">
-    <a href="#hero" class="monogram"><em>Anangsha Halder</em></a>
-    <div class="nav-links">
-      <a href="#about"><span class="num">01</span>About</a>
-      <a href="#now"><span class="num">02</span>Now</a>
-      <a href="#tech-lab"><span class="num">03</span>Tech Lab</a>
-      <a href="#experience"><span class="num">04</span>Work</a>
-      <a href="#projects"><span class="num">05</span>Projects</a>
-      <a href="#skills"><span class="num">06</span>Tooling</a>
-      <a href="#recognition"><span class="num">07</span>Recognition</a>
-    </div>
-    <div class="nav-status">
-      <span id="navClock">—</span> IST
-    </div>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-3d" id="hero3d" aria-hidden="true"></div>
-  <div class="container">
-    <div class="hero-eyebrow"><span class="dot"></span>Available for full-time roles · June 2026</div>
-
-    <h1 class="hero-name">
-      <span class="word prism">Anangsha Halder</span>
-    </h1>
-
-    <div class="hero-tagline">
-      AI &amp; Automation Researcher<span> ·</span> Data Analyst<span> ·</span> ML Researcher<span> ·</span> <span>Springer-Published</span>
-    </div>
-
-    <p class="hero-hook">
-      <em>“</em>I build the <em class="em">AI</em> that automates the work — and the <em class="em">ML</em> that informs it.<em>”</em>
-    </p>
-
-    <div class="hero-badges">
-      <span class="badge"><span class="glyph">◆</span>Springer Nature · ICDMIS-2024</span>
-      <span class="badge b-magenta"><span class="glyph">◆</span>Best Paper · IEEE ICDSNS-2024</span>
-      <span class="badge b-cyan"><span class="glyph">◆</span>Kaggle AI Report 45/370</span>
-      <span class="badge b-violet"><span class="glyph">◆</span>CGPA 9.22 / 10</span>
-    </div>
-
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="#contact">Get in touch <span class="arrow">↗</span></a>
-      <a class="btn btn-ghost" href="#projects">Selected Work</a>
-      <a class="btn btn-ghost" href="https://github.com/ana-2511" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/anangsha-halder-740a40251/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="https://www.researchgate.net/profile/Anangsha-Halder" target="_blank" rel="noopener">ResearchGate</a>
-    </div>
-
-    <div class="hero-meta">
-      <div><span class="label">Based</span><span class="val">Kolkata, IN</span></div>
-      <div><span class="label">Studying</span><span class="val">B.Tech CSE-AI '26 · Neotia</span></div>
-      <div><span class="label">Currently</span><span class="val">Ergode VRT + ISI Kolkata</span></div>
-      <div><span class="label">Reach</span><span class="val">halderanangsha@gmail.com</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- Stats strip with animated counters -->
-<div class="stats-strip">
-  <div class="stats-grid">
-    <div class="stat reveal">
-      <div class="stat-num" data-target="17000" data-suffix="+"><span class="counter">0</span><span class="unit">+</span></div>
-      <div class="stat-label">Supplier SKUs reconciled / day<br><span style="opacity:0.55">via Playwright + OCR pipeline</span></div>
-    </div>
-    <div class="stat reveal" style="transition-delay:0.1s">
-      <div class="stat-num" data-target="200000" data-suffix="+"><span class="counter">0</span><span class="unit">+</span></div>
-      <div class="stat-label">Records in ML training set<br><span style="opacity:0.55">Crop yield · 30+ Indian states</span></div>
-    </div>
-    <div class="stat reveal" style="transition-delay:0.2s">
-      <div class="stat-num" data-target="9.22" data-decimals="2"><span class="counter">0.00</span><span class="unit"> / 10</span></div>
-      <div class="stat-label">CGPA at Neotia University<br><span style="opacity:0.55">B.Tech CSE-AI · Class of 2026</span></div>
-    </div>
-    <div class="stat reveal" style="transition-delay:0.3s">
-      <div class="stat-num" data-target="45"><span class="counter">0</span><span class="unit"> / 370</span></div>
-      <div class="stat-label">Global rank · Kaggle AI Report<br><span style="opacity:0.55">+ Springer + IEEE recognition</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- Marquee tech strip -->
-<div class="marquee">
-  <div class="marquee-track">
-    <span>Playwright <span class="dot">◆</span> Google Vision API <span class="dot">◆</span> PaddleOCR <span class="dot">◆</span> Antigravity <span class="dot">◆</span> Transformers <span class="dot">◆</span> ...</span>
-    <span>Playwright <span class="dot">◆</span> Google Vision API <span class="dot">◆</span> PaddleOCR <span class="dot">◆</span> Antigravity <span class="dot">◆</span> Transformers <span class="dot">◆</span> ...</span>
-  </div>
-</div>
-
-<!-- /01 — ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="section-label reveal">/01 — About</div>
-    <div class="about-grid">
-      <div class="portrait reveal">
-        <div class="portrait-inner">
-          <img src="anangsha.jpg" alt="Anangsha Halder — portrait" loading="lazy" decoding="async" />
-        </div>
-        <div class="portrait-frame"></div>
-        <span class="corner tl">AH · 2026</span>
-        <span class="corner br">Kolkata · IN</span>
-      </div>
-      <div class="about-prose reveal">
-        <p class="lead">Final-year B.Tech (CSE — AI &amp; ML) at <strong>The Neotia University</strong>, splitting my time between production agentic automation and applied ML research.</p>
-        <p>By day, I'm an <em>Automation Expert &amp; Analyst</em> in the VRT department at <strong>Ergode (VirVentures)</strong>, building Playwright + OCR + Google-API pipelines that turn manua[...]</p>
-        <p>By night, I'm a <em>Research Intern</em> at the <strong>Indian Statistical Institute, Kolkata</strong>, working on early prediction of Glacial Lake Outburst Floods using satellite imag[...]</p>
-        <p>And on weekends, I build <em>medical-AI side projects</em> — CNN-based tumor segmentation and multimodal diabetic classifiers — because I think the most interesting problems sit be[...]</p>
-
-        <div class="hobbies">
-          <div class="hobbies-label">◆ Off the clock</div>
-          <div class="hobbies-text">
-            When I step away from the terminal, <span class="h-tag">dancing</span> and <span class="h-tag">singing</span> are my oxygen — the rhythm that resets everything else.
-          </div>
-        </div>
-
-        <div class="about-facts">
-          <div>
-            <div class="fact-label">Degree</div>
-            <div class="fact-val">B.Tech CSE-AI <span class="accent">'26</span></div>
-          </div>
-          <div>
-            <div class="fact-label">CGPA</div>
-            <div class="fact-val"><span class="accent">9.22</span> / 10</div>
-          </div>
-          <div>
-            <div class="fact-label">Publications</div>
-            <div class="fact-val"><span class="accent">Springer</span> · IEEE</div>
-          </div>
-          <div>
-            <div class="fact-label">Kaggle AI Report</div>
-            <div class="fact-val"><span class="accent">45</span> / 370</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- /02 — CURRENTLY -->
-<section id="now">
-  <div class="container">
-    <div class="section-label reveal">/02 — Currently</div>
-    <h2 class="section-title reveal">Two roles, <em>one throughline.</em></h2>
-    <div class="now-grid">
-      <div class="now-card reveal">
-        <div class="now-icon">⌬</div>
-        <div class="now-role">Automation Expert &amp; Analyst Intern</div>
-        <div class="now-org">Ergode VRT <em style="font-style:italic;color:var(--paper-mute)">/ VirVentures</em></div>
-        <div class="now-desc">Production Playwright pipelines, dual-engine OCR (Google Vision + PaddleOCR), Amazon Buy Box classifiers, FedEx LTL freight automation[...]
-      </div>
-      <div class="now-card reveal" style="transition-delay:0.1s">
-        <div class="now-icon">⌖</div>
-        <div class="now-role">AI/ML Research Intern</div>
-        <div class="now-org">ISI Kolkata</div>
-        <div class="now-desc">Early prediction of Glacial Lake Outburst Floods using Landsat &amp; PlanetScope imagery, linear spectral unmixing, and geospatial ML in Python + QGIS.</div>
-      </div>
-      <div class="now-card reveal" style="transition-delay:0.2s">
-        <div class="now-icon">✚</div>
-        <div class="now-role">Side projects</div>
-        <div class="now-org">Medical AI</div>
-        <div class="now-desc">CNN + U-Net tumor segmentation app and a multimodal diabetic-condition classifier combining imaging features with tabular clinical data.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- /03 — NEW WORK: 3D INTERACTIVE LAB SECTION -->
-<section id="tech-lab">
-  <div class="container">
-    <div class="section-label reveal">/03 — 3D Tech Lab</div>
-    <h2 class="section-title reveal">Interactive <em>simulations</em>.</h2>
-    <p class="tech-lab-desc reveal">Play with live 3D models representing my core domains of expertise. Drag, orbit, and execute simulated pipelines in real-time.</p>
-
-    <div class="lab-dashboard reveal">
-      <!-- Tabs headers -->
-      <div class="lab-tabs">
-        <button class="lab-tab active" data-model="ai"><span class="num">01.</span>AI / Machine Learning</button>
-        <button class="lab-tab" data-model="robotics"><span class="num">02.</span>Robotics &amp; RPA</button>
-        <button class="lab-tab" data-model="cs"><span class="num">03.</span>Computer Science</button>
-      </div>
-
-      <!-- Dashboard Grid -->
-      <div class="lab-grid">
-        <!-- Three.js Viewport container -->
-        <div class="lab-viewport" id="labViewport">
-          <div class="viewport-hud">
-            <span class="indicator"></span>
-            <span>THREE.JS ENGINE ACTIVE</span>
-          </div>
-        </div>
-
-        <!-- Sidebar Controls panel -->
-        <div class="lab-sidebar">
-          <!-- AI/ML Panel -->
-          <div class="lab-panel active" id="panel-ai">
-            <h3 class="panel-title">Neural Network <em>Classifier</em></h3>
-            <span class="panel-subtitle">Feed-Forward &amp; Backprop</span>
-            <p class="panel-desc">A deep feed-forward neural network model. Execute manual forward propagation or toggle a high-speed SGD training loop.</p>
-            
-            <button class="lab-btn btn-active" id="ai-btn-feed">Feed Forward Wave</button>
-            <button class="lab-btn" id="ai-btn-train">Train Neural Net</button>
-
-            <div class="status-hud">
-              <div class="status-row"><span class="label">Status</span><span class="val" id="ai-val-status">Idle</span></div>
-              <div class="status-row"><span class="label">Epoch</span><span class="val" id="ai-val-epoch">0 / 150</span></div>
-              <div class="status-row"><span class="label">Loss</span><span class="val" id="ai-val-loss">0.9500</span></div>
-              <div class="status-row"><span class="label">Accuracy</span><span class="val" id="ai-val-acc">32.00%</span></div>
-            </div>
-
-            <div class="loss-chart-container">
-              <canvas id="aiLossChart" width="280" height="90"></canvas>
-            </div>
-          </div>
-
-          <!-- Robotics Panel -->
-          <div class="lab-panel" id="panel-robotics">
-            <h3 class="panel-title">Articulated <em>Robotic Arm</em></h3>
-            <span class="panel-subtitle">6-DOF Manipulator &amp; RPA</span>
-            <p class="panel-desc">A multi-joint cybernetic manipulator. Control individual joint angles manually or activate an autonomous pick-and-place loop.</p>
-
-            <div class="toggle-group">
-              <span class="control-label" style="margin-bottom:0">Cursor Tracking (IK)</span>
-              <label class="toggle-switch">
-                <input type="checkbox" id="robot-ik-toggle">
-                <span class="toggle-slider"></span>
-              </label>
-            </div>
-
-            <!-- Sliders for Manual -->
-            <div class="control-group">
-              <div class="control-label">Base Rotation <span class="val" id="robot-lbl-base">0°</span></div>
-              <input type="range" min="-180" max="180" value="0" class="control-slider" id="robot-slider-base">
-              
-              <div class="control-label">Shoulder Joint <span class="val" id="robot-lbl-shoulder">17°</span></div>
-              <input type="range" min="-10" max="100" value="17" class="control-slider" id="robot-slider-shoulder">
-
-              <div class="control-label">Elbow Joint <span class="val" id="robot-lbl-elbow">28°</span></div>
-              <input type="range" min="5" max="140" value="28" class="control-slider" id="robot-slider-elbow">
-
-              <div class="control-label">Wrist Pitch <span class="val" id="robot-lbl-wrist">11°</span></div>
-              <input type="range" min="-70" max="70" value="11" class="control-slider" id="robot-slider-wrist">
-
-              <div class="control-label">Gripper Claw <span class="val" id="robot-lbl-gripper">15%</span></div>
-              <input type="range" min="0" max="40" value="15" class="control-slider" id="robot-slider-gripper">
-            </div>
-
-            <button class="lab-btn btn-active" id="robot-btn-automate">Automate RPA Work</button>
-
-            <div class="status-hud">
-              <div class="status-row"><span class="label">Status</span><span class="val" id="robot-val-status">Manual Control</span></div>
-              <div class="status-row"><span class="label">Effector X</span><span class="val"><span id="robot-val-x">0.00</span>m</span></div>
-              <div class="status-row"><span class="label">Effector Y</span><span class="val"><span id="robot-val-y">0.00</span>m</span></div>
-              <div class="status-row"><span class="label">Effector Z</span><span class="val"><span id="robot-val-z">0.00</span>m</span></div>
-            </div>
-          </div>
-
-          <!-- Computer Science Panel -->
-          <div class="lab-panel" id="panel-cs">
-            <h3 class="panel-title">Binary <em>Search Tree</em></h3>
-            <span class="panel-subtitle">Pathfinding &amp; Self-Balancing</span>
-            <p class="panel-desc">Visualise core algorithms. Perform golden search pathfinding, insert random leaf nodes, or execute AVL tree rebalancing.</p>
-
-            <div class="search-box-group">
-              <input type="number" min="1" max="99" value="60" class="search-input" id="cs-input-search" placeholder="Node val (1-99)">
-              <button class="lab-btn search-btn" id="cs-btn-search">Search</button>
-            </div>
-
-            <button class="lab-btn" id="cs-btn-insert">Insert Random Node</button>
-            <button class="lab-btn" id="cs-btn-rebalance">Restore Balance (AVL)</button>
-
-            <div class="status-hud" style="min-height: 105px;">
-              <div class="status-row"><span class="label">Status</span><span class="val" id="cs-val-status">Idle</span></div>
-              <div class="status-row" style="flex-direction:column; align-items:flex-start; margin-top:8px">
-                <span class="label" style="margin-bottom:4px">Traversal Trace</span>
-                <span class="val" id="cs-val-path" style="color:var(--amber); line-height:1.3; font-size:10px; word-break:break-all">Path: Complete</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- /04 — EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <div class="section-label reveal">/04 — Trajectory</div>
-    <h2 class="section-title reveal">A few years of <em>shipping</em>.</h2>
-
-    <div class="timeline">
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">Automation Expert &amp; Analyst Intern <span class="at">at</span> <span class="org">Ergode VRT (VirVentures)</span></div>
-          <div class="role-date">Jan 2026 — Present</div>
-        </div>
-        <div class="role-desc">Production Playwright + OCR + Google API pipelines reconciling 17K+ supplier SKUs. Amazon Buy Box pricing classification on 10K+ daily records. FedEx LTL automation[...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Playwright</span>
-          <span class="stack-chip accent">Google Vision API</span>
-          <span class="stack-chip accent">PaddleOCR</span>
-          <span class="stack-chip accent">Antigravity</span>
-          <span class="stack-chip">Python</span>
-          <span class="stack-chip">SQL</span>
-          <span class="stack-chip">Power BI</span>
-          <span class="stack-chip">Power Automate</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">AI/ML Research Intern <span class="at">at</span> <span class="org">Indian Statistical Institute, Kolkata</span></div>
-          <div class="role-date">Apr 2025 — Present</div>
-        </div>
-        <div class="role-desc">Early prediction of Glacial Lake Outburst Floods (GLOFs) using Landsat-8/9 and PlanetScope imagery, linear spectral unmixing, and geospatial ML for terrain classifi[...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Spectral Unmixing</span>
-          <span class="stack-chip accent">Remote Sensing</span>
-          <span class="stack-chip">Python</span>
-          <span class="stack-chip">QGIS</span>
-          <span class="stack-chip">rasterio</span>
-          <span class="stack-chip">scikit-learn</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">AI/ML Research Intern <span class="at">at</span> <span class="org">IIT Indore</span></div>
-          <div class="role-date">Jun 2025 — Sep 2025</div>
-        </div>
-        <div class="role-desc">Early forest-fire prediction for Madhya Pradesh — 13 years of MODIS &amp; VIIRS hotspot data fused with NDVI, LST, rainfall &amp; PET via Google Earth Engine. Pro[...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Google Earth Engine</span>
-          <span class="stack-chip">MODIS</span>
-          <span class="stack-chip">VIIRS</span>
-          <span class="stack-chip">Python</span>
-          <span class="stack-chip">QGIS</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">AI/ML Trainer <span class="at">at</span> <span class="org">LifeSkillsBharat</span></div>
-          <div class="role-date">Dec 2024 — Mar 2025</div>
-        </div>
-        <div class="role-desc">Designed and taught age-appropriate AI/ML modules to Class 5–10 students. Used the AI Sorting Quest Streamlit game as an in-class teaching aid.</div>
-        <div class="role-stack">
-          <span class="stack-chip">Streamlit</span>
-          <span class="stack-chip">Curriculum design</span>
-          <span class="stack-chip">Computer Vision</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">AI/ML Intern <span class="at">at</span> <span class="org">Jayadhi</span></div>
-          <div class="role-date">2025</div>
-        </div>
-        <div class="role-desc">Built &amp;quot;AI Sorting Quest&amp;quot;, an educational Streamlit app teaching supervised vs unsupervised ML through gamified drag-and-drop sorting and live image classi[...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Streamlit Cloud</span>
-          <span class="stack-chip">Python</span>
-          <span class="stack-chip">Computer Vision</span>
-          <span class="stack-chip">Gamification</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">Team Lead · AI/ML Developer <span class="at">at</span> <span class="org">Farmoid Robotech</span></div>
-          <div class="role-date">May 2024 — Oct 2024</div>
-        </div>
-        <div class="role-desc">Led a 4-person team building Crop Yield + Market Price prediction on a 200,000-record agricultural dataset across 30+ Indian states. Deployed as two Streamlit apps [...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Team Lead</span>
-          <span class="stack-chip">Random Forest</span>
-          <span class="stack-chip">XGBoost</span>
-          <span class="stack-chip">scikit-learn</span>
-          <span class="stack-chip">Streamlit</span>
-        </div>
-      </div>
-
-      <div class="role reveal">
-        <div class="role-header">
-          <div class="role-title">AI Intern <span class="at">at</span> <span class="org">CodeClause</span></div>
-          <div class="role-date">Dec 2023 — Jan 2024</div>
-        </div>
-        <div class="role-desc">Built the Personality Prediction System via CV Analysis — awarded &amp;quot;Intern of the Month&amp;quot; for the project. Also shipped an Email Spam Classifier (97.5% ac[...]
-        <div class="role-stack">
-          <span class="stack-chip accent">Intern of the Month</span>
-          <span class="stack-chip">Random Forest</span>
-          <span class="stack-chip">NLP</span>
-          <span class="stack-chip">Streamlit</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- /05 — PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="section-label reveal">/05 — Selected Work</div>
-    <h2 class="section-title reveal">Six things I'm <em>most proud</em> of.</h2>
-
-    <div class="projects-grid">
-      <a class="project spotlight reveal" href="https://github.com/ana-2511/virventures" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>01 · Production Automation</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">⌬</span>VirVentures Automation Suite</div>
-        <div class="project-desc">End-to-end agentic pipeline reconciling <strong>17,000+ supplier SKUs</strong> into the master sheet. Playwright handles scraping; a dual-engine OCR (Google Visi[...]
-        <div class="project-stack">
-          <span class="chip">Playwright</span>
-          <span class="chip">Google Vision API</span>
-          <span class="chip">PaddleOCR</span>
-          <span class="chip">Google Sheets API</span>
-          <span class="chip">OpenCV</span>
-          <span class="chip">rapidfuzz</span>
-          <span class="chip">Python 3.11</span>
-        </div>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Anangsha Halder Home">
+        <span class="brand-mark">AH</span>
+        <span class="brand-name">Anangsha Halder</span>
       </a>
 
-      <a class="project reveal" href="https://github.com/ana-2511/nifty50" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>02 · Quant ML</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">▲</span>NIFTY50 Transformer</div>
-        <div class="project-desc">Multi-horizon intraday price forecasting with a Transformer architecture. Predicts Δ-close across 1/3/6/12-step horizons plus timing of intraday max &amp; min [...]
-        <div class="project-stack">
-          <span class="chip">PyTorch</span>
-          <span class="chip">Transformer</span>
-          <span class="chip">Streamlit</span>
-          <span class="chip">Backtesting</span>
-        </div>
-      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-      <a class="project reveal" href="https://github.com/ana-2511/fedex" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>03 · Logistics RPA</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">◰</span>FedEx LTL Automation</div>
-        <div class="project-desc">Playwright agents handling FedEx Less-Than-Truckload freight workflows — rate fetching, label generation, dispatch — driven from a Google Sheet. Built with A[...]
-        <div class="project-stack">
-          <span class="chip">Playwright</span>
-          <span class="chip">Google Antigravity</span>
-          <span class="chip">Google Service Accounts</span>
-          <span class="chip">Python</span>
-        </div>
-      </a>
-
-      <a class="project reveal" href="https://github.com/ana-2511/tumor-segmentation-app" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>04 · Medical AI</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">✚</span>Tumor Segmentation &amp; Classifier</div>
-        <div class="project-desc">U-Net for pixel-level tumor segmentation followed by a CNN classifier predicting type / grade. Streamlit UI with annotated overlay and confidence scores. For res[...]
-        <div class="project-stack">
-          <span class="chip">TensorFlow</span>
-          <span class="chip">Keras</span>
-          <span class="chip">U-Net</span>
-          <span class="chip">OpenCV</span>
-          <span class="chip">Streamlit</span>
-        </div>
-      </a>
-
-      <a class="project reveal" href="https://github.com/ana-2511/CodeClauseInternship_CVAnalysis" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>05 · HR-tech ML</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">◉</span>Personality Prediction via CV</div>
-        <div class="project-desc">Extracts Big-5 personality traits from resume DOCX files using Random Forest + NLP keyword analysis. Compares two candidates side-by-side for a target role. <em>[...]
-        <div class="project-stack">
-          <span class="chip">scikit-learn</span>
-          <span class="chip">Random Forest</span>
-          <span class="chip">python-docx</span>
-          <span class="chip">NLTK</span>
-          <span class="chip">Streamlit</span>
-        </div>
-      </a>
-
-      <a class="project reveal" href="https://ai-sorting-quest-jayadhi.streamlit.app/" target="_blank" rel="noopener">
-        <div class="project-num">
-          <span>06 · EdTech · LIVE</span>
-          <span class="project-arrow">→</span>
-        </div>
-        <div class="project-title"><span class="icon">◇</span>AI Sorting Quest</div>
-        <div class="project-desc">Live educational Streamlit app teaching supervised vs unsupervised ML to school students. Drag-and-drop fruit sorting, live image classification, gamified leader[...]
-        <div class="project-stack">
-          <span class="chip">Streamlit Cloud</span>
-          <span class="chip">Computer Vision</span>
-          <span class="chip">Gamification</span>
-          <span class="chip">EdTech</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- /06 — TOOLING -->
-<section id="skills">
-  <div class="container">
-    <div class="section-label reveal">/06 — Tooling</div>
-    <h2 class="section-title reveal">What I reach for, <em>by purpose.</em></h2>
-
-    <div class="skills-grid">
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">Automation &amp; Agentic AI</div>
-        <div class="skill-list">
-          <span>Playwright</span><span>·</span>
-          <span>Google Antigravity</span><span>·</span>
-          <span>Google Vision API</span><span>·</span>
-          <span>PaddleOCR</span><span>·</span>
-          <span>Power Automate</span><span>·</span>
-          <span>Google Workspace APIs</span><span>·</span>
-          <span>Agentic workflows</span><span>·</span>
-          <span>RPA</span><span>·</span>
-          <span>Prompt Engineering</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">AI / ML / Deep Learning</div>
-        <div class="skill-list">
-          <span>Python</span><span>·</span>
-          <span>scikit-learn</span><span>·</span>
-          <span>XGBoost</span><span>·</span>
-          <span>TensorFlow</span><span>·</span>
-          <span>Keras</span><span>·</span>
-          <span>PyTorch</span><span>·</span>
-          <span>Transformers</span><span>·</span>
-          <span>Random Forest</span><span>·</span>
-          <span>CNN</span><span>·</span>
-          <span>U-Net</span><span>·</span>
-          <span>LSTM</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">Generative AI &amp; Content</div>
-        <div class="skill-list">
-          <span>ChatGPT</span><span>·</span>
-          <span>Claude</span><span>·</span>
-          <span>Gemini</span><span>·</span>
-          <span>Midjourney</span><span>·</span>
-          <span>Runway</span><span>·</span>
-          <span>Pomelli</span><span>·</span>
-          <span>Canva AI</span><span>·</span>
-          <span>Pictory AI</span><span>·</span>
-          <span>Genie by Luma Labs</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">Geospatial &amp; Research</div>
-        <div class="skill-list">
-          <span>QGIS</span><span>·</span>
-          <span>Google Earth Engine</span><span>·</span>
-          <span>Spectral Unmixing</span><span>·</span>
-          <span>rasterio</span><span>·</span>
-          <span>Landsat</span><span>·</span>
-          <span>PlanetScope</span><span>·</span>
-          <span>MODIS</span><span>·</span>
-          <span>VIIRS</span><span>·</span>
-          <span>Remote Sensing</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">Data &amp; BI</div>
-        <div class="skill-list">
-          <span>SQL</span><span>·</span>
-          <span>PostgreSQL</span><span>·</span>
-          <span>pandas</span><span>·</span>
-          <span>NumPy</span><span>·</span>
-          <span>Power BI</span><span>·</span>
-          <span>Metabase</span><span>·</span>
-          <span>Excel</span><span>·</span>
-          <span>ETL</span><span>·</span>
-          <span>Data Wrangling</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="skill-cat-title">Deployment &amp; Web</div>
-        <div class="skill-list">
-          <span>Streamlit</span><span>·</span>
-          <span>Flask</span><span>·</span>
-          <span>Render</span><span>·</span>
-          <span>GitHub Actions</span><span>·</span>
-          <span>Node.js</span><span>·</span>
-          <span>HTML</span><span>·</span>
-          <span>CSS</span><span>·</span>
-          <span>JavaScript</span>
-        </div>
+      <div class="nav-actions">
+        <span class="status-pill"><span class="status-dot"></span>Available for Hire</span>
+        <a href="#contact" class="btn btn-sm btn-primary">Hire Me</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- /07 — RECOGNITION -->
-<section id="recognition">
-  <div class="container">
-    <div class="section-label reveal">/07 — Recognition</div>
-    <h2 class="section-title reveal">Published <em class="prism-em">and</em> awarded.</h2>
-
-    <div class="recog-grid">
-      <div class="reveal">
-        <div class="skill-cat-title" style="margin-bottom:24px">Publications</div>
-        <ul class="pub-list">
-          <li>
-            <div class="pub-venue">Springer Nature · ICDMIS-2024 · Book Chapter</div>
-            <div class="pub-title">Early Detection and Classification of Blight Diseases in Tomato and Potato Leaves Using Deep CNNs</div>
-            <div class="pub-desc">Custom CNN for plant disease detection, achieving <strong>89% classification accuracy</strong> across tomato and potato leaf datasets — with comparative analys[...]
-          </li>
-          <li>
-            <div class="pub-venue">Kaggle AI Report 2023</div>
-            <div class="pub-title">What if Generative AI and LLMs break their rules?</div>
-            <div class="pub-desc">Explored emergent failure modes of large language models and proposed taxonomies of rule-deviation behaviour. Ranked <strong>45 / 370</strong> globally.</div>
-          </li>
-          <li>
-            <div class="pub-venue">Additional publications</div>
-            <div class="pub-title">Climatic factors and malarial incidents in Kolkata · Tomato Leaf Blight via Deep Neural Networks · AI in vector-borne disease control</div>
-            <div class="pub-desc">Co-authored peer-reviewed work spanning healthcare AI, climate analytics, and deep-learning-based plant pathology.</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="reveal">
-        <div class="skill-cat-title" style="margin-bottom:24px">Honors &amp; Awards</div>
-        <ul class="award-list">
-          <li>
-            <div class="award">
-              <div class="award-rank">★</div>
-              <div>
-                <div class="award-name">Best Paper Presenter — 2nd IEEE ICDSNS-2024</div>
-                <div class="award-sub">Kalpataru Institute of Technology, Tiptur</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">◇</div>
-              <div>
-                <div class="award-name">Best Panelist Speaker — Women's Day</div>
-                <div class="award-sub">The Neotia University · International Women's Day Panel</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">♛</div>
-              <div>
-                <div class="award-name">Miss Freshers 2022</div>
-                <div class="award-sub">The Neotia University · Freshers' crown title</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">45</div>
-              <div>
-                <div class="award-name">Kaggle AI Report — Global Ranking</div>
-                <div class="award-sub">45 of 370 global submissions · 2023</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">⚡</div>
-              <div>
-                <div class="award-name">Social Media Manager — The Techniche</div>
-                <div class="award-sub">Official tech club, The Neotia University · Content &amp; community lead</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">3rd</div>
-              <div>
-                <div class="award-name">Brainathon — The Neotia University</div>
-                <div class="award-sub">2024</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">142</div>
-              <div>
-                <div class="award-name">All India Rank — Common Internship Test (CIT)</div>
-                <div class="award-sub">AIR 142</div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="award">
-              <div class="award-rank">◆</div>
-              <div>
-                <div class="award-name">Intern of the Month — CodeClause</div>
-                <div class="award-sub">For the Personality Prediction System · Jan 2024</div>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Stack</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/918617798862?text=Hi%20Anangsha%2C%20I%27d%20like%20to%20discuss%20an%20automation%20or%20marketplace%20project." target="_blank" rel="noopener" class="btn btn-primary btn-block">Chat on WhatsApp</a>
     </div>
-    <div class="cert-block reveal">
-      <div class="cert-block-title">Certifications</div>
-      <div class="cert-grid">
-        <div class="cert">
-          <div class="cert-badge">Microsoft</div>
-          <div>
-            <div class="cert-issuer">Microsoft / LinkedIn</div>
-            <div class="cert-name">Career Essentials in Generative AI</div>
-            <div class="cert-sub">Microsoft &amp; LinkedIn</div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="mono">KOLKATA, IN · <span id="istClock">--:--</span> IST</span>
+            <span class="sep">·</span>
+            <span>REMOTE WORLDWIDE</span>
+          </div>
+
+          <h1 class="hero-title">
+            I turn messy marketplace ops into <em>self-running</em> systems.
+          </h1>
+
+          <p class="hero-sub">
+            Marketplace Operations &amp; Automation Specialist — <strong>Pro in GrokBot</strong>, MCP workflows, Playwright scrapers, Chrome Extensions (MV3), and AI reply engines. Available for fast, fixed-price freelance builds starting at <strong>$25</strong>.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#services" class="btn btn-primary">See 24-Hr Packages <span class="arrow">↓</span></a>
+            <a href="#projects" class="btn btn-ghost">Explore 16 Builds</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/anangsha-halder-740a40251" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/ana-2511" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.researchgate.net/profile/Anangsha-Halder" target="_blank" rel="noopener">ResearchGate ↗</a>
+            <a href="https://wa.me/918617798862" target="_blank" rel="noopener">WhatsApp ↗</a>
           </div>
         </div>
 
-        <div class="cert">
-          <div class="cert-badge">Google</div>
-          <div>
-            <div class="cert-issuer">Google Cloud Skills Boost</div>
-            <div class="cert-name">Introduction to Generative AI</div>
-            <div class="cert-sub">Google Cloud</div>
-          </div>
-        </div>
-
-        <div class="cert">
-          <div class="cert-badge">LinkedIn</div>
-          <div>
-            <div class="cert-issuer">LinkedIn Learning</div>
-            <div class="cert-name">Artificial Intelligence Case Studies in Different Business Industries</div>
-            <div class="cert-sub">LinkedIn Learning</div>
-          </div>
-        </div>
-
-        <div class="cert">
-          <div class="cert-badge">Duke</div>
-          <div>
-            <div class="cert-issuer">Duke University / Coursera</div>
-            <div class="cert-name">Programming Fundamentals</div>
-            <div class="cert-sub">Coursera</div>
-          </div>
-        </div>
-
-        <div class="cert">
-          <div class="cert-badge">be10x</div>
-          <div>
-            <div class="cert-issuer">Office Master</div>
-            <div class="cert-name">Power BI Workshop</div>
-            <div class="cert-sub">be10x</div>
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="assets/anangsha.jpg" alt="Portrait of Anangsha Halder" loading="eager" />
+            </div>
+            <div class="portrait-meta">
+              <div>
+                <div class="portrait-role">Automation &amp; AI Engineer</div>
+                <div class="portrait-sub">GrokBot Pro · Amazon · eBay · Etsy · Walmart</div>
+              </div>
+              <span class="badge badge-teal">24–48h Delivery</span>
+            </div>
           </div>
         </div>
       </div>
+
+      <!-- Proof Bar -->
+      <div class="container metrics-strip">
+        <div class="metric-card">
+          <div class="metric-value">$0 → $18K</div>
+          <div class="metric-label">Amazon UAE store recovered in 2 months</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">17,000+</div>
+          <div class="metric-label">Supplier SKUs automated with OCR &amp; scrapers</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">10,542</div>
+          <div class="metric-label">Mathis SKUs audited across 12 templates</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">4.5% → 3%</div>
+          <div class="metric-label">eBay defect rate cut in 3 months</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Freelance Offers -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">/01 — FREELANCE SERVICES</span>
+          <h2 class="section-title">Fixed-price builds, <em>delivered fast.</em></h2>
+          <p class="section-desc">Clear scope, fast turnaround, no bloated retainers. Pick a starter package or message me with the exact spreadsheet, store, or workflow eating your hours.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="badge">24 Hours</span>
+              <span class="service-price">From <strong>$25</strong></span>
+            </div>
+            <h3>Marketplace Audit &amp; Pricing Fix</h3>
+            <p>Full diagnostic for Amazon, eBay, Etsy, Walmart, or Mathis Seller Hub accounts stuck on defects, Buy Box loss, or suppressed SKUs.</p>
+            <ul class="check-list">
+              <li>Account health &amp; defect-rate recovery plan</li>
+              <li>SKU-level margin, VAT, commission &amp; Buy Box check</li>
+              <li>MAP compliance &amp; suppressed listing diagnosis</li>
+              <li>Actionable Google Sheet checklist delivered same/next day</li>
+            </ul>
+            <button class="btn btn-ghost btn-block service-select" data-package="Marketplace Audit & Pricing Fix (from $25)">Request This Package →</button>
+          </article>
+
+          <article class="service-card service-featured">
+            <div class="popular-tag mono">MOST REQUESTED</div>
+            <div class="service-top">
+              <span class="badge badge-teal">24–48 Hours</span>
+              <span class="service-price">From <strong>$30</strong></span>
+            </div>
+            <h3>Scraping, Sheets &amp; Bot Automation</h3>
+            <p>Replace hours of copy-paste work with reliable Python, Playwright, Google Apps Script, Chrome Extension, or GrokBot automations.</p>
+            <ul class="check-list">
+              <li>Vendor SKU, price &amp; freight rate scrapers → Google Sheets</li>
+              <li>Bulk eBay / Etsy / Walmart / Mathis listing &amp; P&amp;Q updaters</li>
+              <li>Chrome Extensions (MV3) for 500K+ row CSV/XLSX checks</li>
+              <li>Automated email routing &amp; scheduled dashboard reports</li>
+            </ul>
+            <button class="btn btn-primary btn-block service-select" data-package="Scraping, Sheets & Bot Automation (from $30)">Book Automation Build →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="badge">24–72 Hours</span>
+              <span class="service-price">From <strong>$45</strong></span>
+            </div>
+            <h3>GrokBot, MCP &amp; AI Lead Systems</h3>
+            <p>Production AI workflows built with GrokBot, MCP, Claude/OpenAI/Gemini APIs, plus clean outbound decision-maker lead lists.</p>
+            <ul class="check-list">
+              <li>Custom GrokBot &amp; MCP workflow setup and prompt tuning</li>
+              <li>Human-in-the-loop AI customer reply bots (Gmail/eBay)</li>
+              <li>250–500 enriched, verified B2B decision-maker leads</li>
+              <li>Serverless deployment on Netlify + PostgreSQL</li>
+            </ul>
+            <button class="btn btn-ghost btn-block service-select" data-package="GrokBot, MCP & AI Lead Systems (from $45)">Start AI Workflow →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">/02 — SHIPPED WORK</span>
+          <h2 class="section-title">Production bots, tools &amp; <em>research.</em></h2>
+          <p class="section-desc">Verified projects spanning live e-commerce automation, GrokBot &amp; MCP pipelines, Chrome extensions, and peer-reviewed AI/ML. Click any card for the full breakdown.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All <span class="count" id="count-all">0</span></button>
+          <button class="filter-btn" data-filter="marketplace" role="tab" aria-selected="false">Marketplace Bots</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">GrokBot &amp; AI</button>
+          <button class="filter-btn" data-filter="extensions" role="tab" aria-selected="false">Chrome &amp; Web Apps</button>
+          <button class="filter-btn" data-filter="ml" role="tab" aria-selected="false">ML &amp; Research</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills / Stack -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">/03 — TOOLKIT</span>
+          <h2 class="section-title">Built to ship <em>end to end.</em></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card skill-highlight">
+            <div class="skill-cat mono">AI, GROKBOT &amp; AGENTS</div>
+            <div class="tags">
+              <span class="tag tag-accent">GrokBot (Pro)</span>
+              <span class="tag tag-accent">MCP (Model Context Protocol)</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Claude API</span>
+              <span class="tag">OpenAI API</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">DeepSeek</span>
+              <span class="tag">Generative AI</span>
+              <span class="tag">CNN / LSTM / GAN</span>
+              <span class="tag">Random Forest</span>
+              <span class="tag">Remote Sensing</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat mono">AUTOMATION &amp; INTEGRATION</div>
+            <div class="tags">
+              <span class="tag">Playwright</span>
+              <span class="tag">PyAutoGUI</span>
+              <span class="tag">Tesseract OCR</span>
+              <span class="tag">Chrome Extensions (MV3)</span>
+              <span class="tag">Web Workers</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Google Sheets &amp; Drive API</span>
+              <span class="tag">Google Apps Script</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Netlify Serverless</span>
+              <span class="tag">GCP</span>
+              <span class="tag">n8n</span>
+              <span class="tag">Power Automate</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat mono">MARKETPLACE OPERATIONS</div>
+            <div class="tags">
+              <span class="tag">Amazon Seller Central</span>
+              <span class="tag">eBay Seller Hub</span>
+              <span class="tag">Etsy</span>
+              <span class="tag">Walmart Marketplace</span>
+              <span class="tag">Mathis Home</span>
+              <span class="tag">Buy Box Pricing</span>
+              <span class="tag">MAP Compliance</span>
+              <span class="tag">Promotion Pricing</span>
+              <span class="tag">Account Health</span>
+              <span class="tag">Apollo / Seamless / Instantly</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-cat mono">PROGRAMMING &amp; DATA</div>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Excel (VLOOKUP, Pivot Tables)</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Metabase</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">ETL Pipelines</span>
+              <span class="tag">Dashboards</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Credentials -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">/04 — EXPERIENCE &amp; CREDENTIALS</span>
+          <h2 class="section-title">Track record across ops &amp; <em>research.</em></h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="tl-date mono">JAN 2026 – PRESENT</div>
+              <h3>E-Commerce Marketplace Operations &amp; Automation Analyst</h3>
+              <div class="tl-org">Ergode Inc. (VirVentures) · Kolkata, India</div>
+              <p>Manage Amazon UAE, eBay, Etsy, Mathis Home &amp; 4+ marketplaces. Recovered Amazon UAE from $0 to $18K in 2 months, cut eBay defect rate from 4.5% to 3%, and shipped production automation spanning GrokBot, MCP, Playwright, Chrome Extensions (MV3), ReplyAssist Cloud, and scheduled reporting pipelines.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-date mono">APR 2025 – JUL 2026</div>
+              <h3>AI/ML Research Intern</h3>
+              <div class="tl-org">Indian Statistical Institute (ISI) · Kolkata, India</div>
+              <p>Classified glacial terrain from satellite imagery with 90% accuracy using spectral unmixing, linear mixing models, GANs, and diffusion models in Python and GDAL.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-date mono">JUN 2025 – AUG 2025</div>
+              <h3>AI/ML Research Intern</h3>
+              <div class="tl-org">IIT Indore · Remote</div>
+              <p>Built early forest fire prediction models for Madhya Pradesh using remote sensing and climatic pattern analysis; delivered visualization reports.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="tl-date mono">MAY 2024 – OCT 2024</div>
+              <h3>Machine Learning Intern (Team Lead)</h3>
+              <div class="tl-org">Farmoid Robotech Pvt. Ltd. · Bangalore (Remote)</div>
+              <p>Led crop yield and market price prediction; engineered ETL pipelines on 200,000+ crop records and deployed analytics dashboards.</p>
+            </article>
+          </div>
+
+          <aside class="creds-col">
+            <div class="cred-box">
+              <div class="skill-cat mono">EDUCATION</div>
+              <h4>B.Tech CSE (AI &amp; ML Specialization)</h4>
+              <p>The Neotia University · 2022–2026</p>
+              <div class="cred-metric">CGPA <strong>9.28 / 10</strong></div>
+            </div>
+
+            <div class="cred-box">
+              <div class="skill-cat mono">PUBLICATIONS &amp; AWARDS</div>
+              <ul class="mini-list">
+                <li><strong>Best Paper Award</strong> — 2nd IEEE ICDSNS-2024</li>
+                <li><strong>Springer Nature Book Chapter (2025)</strong> — Tomato &amp; Potato Blight CNN (89% accuracy)</li>
+                <li><strong>Kaggle AI Report 2023</strong> — Global Rank 45 / 370</li>
+                <li><strong>3rd Rank</strong> — Brainathon</li>
+              </ul>
+            </div>
+
+            <div class="cred-box">
+              <div class="skill-cat mono">CERTIFICATIONS</div>
+              <ul class="mini-list">
+                <li>Career Essentials in Generative AI (Microsoft &amp; LinkedIn)</li>
+                <li>Introduction to Generative AI (Google Cloud)</li>
+                <li>AI in Business (LinkedIn Learning)</li>
+                <li>Power BI Workshop (be10x)</li>
+                <li>Programming Fundamentals (Duke University)</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker mono">/05 — START A PROJECT</span>
+          <h2 class="section-title">Need it built by <em>tomorrow?</em></h2>
+          <p class="section-desc">Send me your messy sheet, scraper target, marketplace issue, or GrokBot idea. I reply quickly with an honest timeline and fixed price.</p>
+
+          <div class="contact-direct">
+            <button class="direct-row" id="copyEmailBtn" type="button" data-email="halderanangsha@gmail.com">
+              <span class="mono direct-label">EMAIL</span>
+              <span class="direct-val">halderanangsha@gmail.com</span>
+              <span class="copy-hint" id="copyHint">Copy</span>
+            </button>
+
+            <a class="direct-row" href="https://wa.me/918617798862?text=Hi%20Anangsha%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">
+              <span class="mono direct-label">WHATSAPP</span>
+              <span class="direct-val">+91 86177 98862</span>
+              <span class="copy-hint">Chat ↗</span>
+            </a>
+
+            <a class="direct-row" href="https://www.linkedin.com/in/anangsha-halder-740a40251" target="_blank" rel="noopener">
+              <span class="mono direct-label">LINKEDIN</span>
+              <span class="direct-val">in/anangsha-halder-740a40251</span>
+              <span class="copy-hint">Open ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" name="freelance-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="inquiryForm">
+          <input type="hidden" name="form-name" value="freelance-inquiry" />
+          <p class="sr-only"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+
+          <div class="form-row">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Rivera" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="package">Package / Need</label>
+            <select id="package" name="package">
+              <option value="Marketplace Audit & Pricing Fix (from $25)">Marketplace Audit &amp; Pricing Fix (from $25)</option>
+              <option value="Scraping, Sheets & Bot Automation (from $30)">Scraping, Sheets &amp; Bot Automation (from $30)</option>
+              <option value="GrokBot, MCP & AI Lead Systems (from $45)">GrokBot, MCP &amp; AI Lead Systems (from $45)</option>
+              <option value="Custom Project / Full-time Role">Custom Project / Full-time Role</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="What task, marketplace, or spreadsheet do you want automated? Mention any deadline." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Send Brief &amp; Get Quote →</button>
+          <p class="form-note" id="formStatus">Or <a href="mailto:halderanangsha@gmail.com">email directly</a> for fastest reply.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono">© <span id="year"></span> ANANGSHA HALDER · KOLKATA, INDIA</div>
+      <div class="footer-links">
+        <a href="https://github.com/ana-2511" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/anangsha-halder-740a40251" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.researchgate.net/profile/Anangsha-Halder" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div class="modal-meta">
+        <span class="badge badge-teal" id="modalBadge">Category</span>
+        <span class="mono modal-status" id="modalStatus">Live</span>
+      </div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-impact" id="modalImpact"></p>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="tags" id="modalStack"></div>
+      <div class="modal-actions" id="modalActions"></div>
     </div>
   </div>
-</section>
 
-<!-- /08 — CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="contact-eyebrow reveal">/08 — Get in touch</div>
-    <h2 class="contact-headline reveal">Building something <em>interesting?</em></h2>
-    <p class="contact-sub reveal">I'm open to full-time AI Automation Engineering, AI/ML, GenAI, and Medical AI roles starting June 2026 — and always up for research collaborations.</p>
-    <div style="position:relative; display:inline-block;" class="reveal">
-      <a href="mailto:halderanangsha@gmail.com" class="contact-mail" id="emailLink">
-        halderanangsha@gmail.com
-        <span class="copied" id="copied">copied</span>
-      </a>
-    </div>
-    <div class="contact-socials reveal">
-      <a href="https://www.linkedin.com/in/anangsha-halder-740a40251/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://github.com/ana-2511" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://www.researchgate.net/profile/Anangsha-Halder" target="_blank" rel="noopener">ResearchGate ↗</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="inner">
-    <div>© <span id="year">2026</span> — Anangsha Halder. <span style="opacity:0.6">All work, all rights.</span></div>
-    <div>Handcrafted in Kolkata <span class="heart">●</span> Built with care &amp; coffee.</div>
-  </div>
-</footer>
-
-<!-- Floating Recruiter Hub Widget -->
-<div class="recruiter-hub" id="recruiterHub">
-  <button class="recruiter-trigger" id="hubTrigger" aria-label="Recruiter Portal">💼</button>
-  <div class="recruiter-card">
-    <h4 class="recruiter-title">Recruiter <em>Console</em></h4>
-    <span class="recruiter-sub">Quick stats &amp; credentials</span>
-    
-    <div class="recruiter-metrics">
-      <div class="recruiter-metric-row"><span class="label">Degree</span><span class="val">B.Tech CSE-AI '26</span></div>
-      <div class="recruiter-metric-row"><span class="label">CGPA</span><span class="val accent">9.22 / 10</span></div>
-      <div class="recruiter-metric-row"><span class="label">Publications</span><span class="val">Springer · IEEE</span></div>
-      <div class="recruiter-metric-row"><span class="label">Kaggle AI</span><span class="val accent">Global Rank 45</span></div>
-      <div class="recruiter-metric-row"><span class="label">Status</span><span class="val" style="color:var(--teal)">Ready to Hire</span></div>
-    </div>
-
-    <div class="recruiter-actions">
-      <a href="mailto:halderanangsha@gmail.com" class="btn btn-primary recruiter-btn">Direct Email</a>
-      <a href="#contact" class="btn btn-ghost recruiter-btn">Schedule Meeting</a>
-      <button class="btn btn-ghost recruiter-btn" onclick="window.print()">Print Resume / Portfolio</button>
-    </div>
-  </div>
-</div>
-
-<!-- ===== Three.js WebGL Engine library ===== -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
-<!-- ===== Modular 3D Simulations & Controllers ===== -->
-<script src="js/models/hero-neural-net.js"></script>
-<script src="js/models/neural-net.js"></script>
-<script src="js/models/robotic-arm.js"></script>
-<script src="js/models/binary-tree.js"></script>
-
-<!-- ===== Core Page Orchestrator script ===== -->
-<script src="js/main.js"></script>
-
+  <script src="app.js"></script>
 </body>
 </html>
